@@ -1,0 +1,6 @@
+Cola,50.0
+Chips,30.0
+Eggs,10.0
+Milk,40.0
+Yoghurt,30.0
+IceCream,45.0
